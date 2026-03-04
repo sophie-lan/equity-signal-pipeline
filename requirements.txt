@@ -1,0 +1,7 @@
+yfinance==0.2.66
+pandas==2.3.3
+scikit-learn==1.7.2
+backtrader==1.9.78.123
+quantstats==0.0.77
+matplotlib==3.10.7
+pytest==9.0.2

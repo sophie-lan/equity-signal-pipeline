@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Generated data (large / reproducible from pipeline)
+data/raw/
+data/features/
+data/predictions/
+data/bt_ready/
+data/large_universe_sample.csv
+
+# Generated HTML reports (large files, reproducible from pipeline)
+output/reports/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Internal / session files
+todo.md
+.claude/
+*.pages
